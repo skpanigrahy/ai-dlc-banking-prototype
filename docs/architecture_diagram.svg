@@ -1,0 +1,25 @@
+<svg width="700" height="380" xmlns="http://www.w3.org/2000/svg">
+  <rect x="20" y="60" width="120" height="70" fill="#F0F8FF" stroke="#0074D9" rx="12"/>
+  <text x="80" y="90" font-size="14" text-anchor="middle">API Gateway</text>
+  <rect x="180" y="30" width="120" height="60" fill="#FAFAE3" stroke="#2ECC40" rx="12"/>
+  <text x="240" y="60" font-size="13" text-anchor="middle">Lambda: Account</text>
+  <rect x="180" y="110" width="120" height="60" fill="#FAFAE3" stroke="#2ECC40" rx="12"/>
+  <text x="240" y="140" font-size="13" text-anchor="middle">Lambda: KYC</text>
+  <rect x="180" y="190" width="120" height="60" fill="#FAFAE3" stroke="#2ECC40" rx="12"/>
+  <text x="240" y="220" font-size="13" text-anchor="middle">Lambda: Transactions</text>
+  <rect x="340" y="30" width="130" height="60" fill="#F9F5F6" stroke="#FF851B" rx="12"/>
+  <text x="405" y="60" font-size="13" text-anchor="middle">DynamoDB</text>
+  <rect x="340" y="120" width="130" height="40" fill="#F9F5F6" stroke="#FF851B" rx="12"/>
+  <text x="405" y="145" font-size="13" text-anchor="middle">S3 (KYC Docs)</text>
+  <rect x="340" y="180" width="130" height="40" fill="#F9F5F6" stroke="#FF851B" rx="12"/>
+  <text x="405" y="205" font-size="13" text-anchor="middle">SQS (Events)</text>
+  <polyline points="140,95 180,60" fill="none" stroke="#888" stroke-width="2"/>
+  <polyline points="140,95 180,140" fill="none" stroke="#888" stroke-width="2"/>
+  <polyline points="140,95 180,220" fill="none" stroke="#888" stroke-width="2"/>
+  <polyline points="300,60 340,60" fill="none" stroke="#888" stroke-width="2"/>
+  <polyline points="300,140 340,140" fill="none" stroke="#888" stroke-width="2"/>
+  <polyline points="300,220 340,200" fill="none" stroke="#888" stroke-width="2"/>
+  <rect x="510" y="90" width="140" height="60" fill="#EBF5FB" stroke="#7FDBFF" rx="12"/>
+  <text x="580" y="120" font-size="13" text-anchor="middle">Monitoring, Alerts</text>
+  <polyline points="470,60 510,120" fill="none" stroke="#888" stroke-width="2"/>
+</svg>

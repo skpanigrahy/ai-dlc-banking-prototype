@@ -10,6 +10,18 @@ This repository demonstrates a practical AI-Driven Development Lifecycle (AI-DLC
 - Automated testing with pytest
 - OpenAPI spec for REST APIs
 - Sample AI prompts for Amazon Q Developer / Bedrock
+### KYC Documents (S3)
+- Upload and retrieve customer KYC docs securely.
+- Bucket name output by Terraform.
+
+### Event Processing (SQS)
+- Asynchronous actions after KYC or Transactions.
+- Lambda can consume from the SQS queue when needed.
+
+### Monitoring
+- CloudWatch alarms on Lambda errors; logs retained 14 days.
+- Extend with metric filters for suspicious activity.
+
 
 ## Prerequisites
 
